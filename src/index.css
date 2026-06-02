@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-primary: #0052FF;
+  --color-brand-blue: #0052FF;
+}
+
+body {
+  background-color: #FFFFFF;
+}
+
+/* Custom shadow for brutalist styling */
+.brutalist-shadow {
+  box-shadow: 4px 4px 0px 0px #000000;
+}
+
+.brutalist-shadow-blue {
+  box-shadow: 4px 4px 0px 0px #0052FF;
+}
+
+.brutalist-shadow-sm {
+  box-shadow: 2px 2px 0px 0px #000000;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SalamaCare Healthcare Hub",
+  "description": "An interactive digital healthcare solution for remote regions featuring Telemedicine Selectors, SMS Alert Schedulers, and secure AI-powered Clinical Symptom Screeners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
